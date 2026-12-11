@@ -1,0 +1,68 @@
+.main{
+  margin:20px auto 30px;
+  background-color: #EEF2F7;
+  width:70rem;
+  display:flex;
+  flex-direction: column;
+}
+.head
+{
+  text-align: center;
+}
+
+.img{
+height: 50px;
+  padding: 20px;
+  margin-top: 10px;
+  margin-bottom: -25px;
+}
+
+.heading
+{
+
+}
+
+.balance
+{
+  background-color: #4F46E5;
+  width: 68rem;
+  margin-inline: auto;
+  border-radius: 10px;
+  height: 10rem;
+}
+
+.txt1{
+  color: #ffffffe0;
+  padding-top: 14px;
+  margin-bottom: -55px;
+  font-weight: 501;
+  font-size: 20px;
+}
+
+.txt2{
+font-size: 65px;
+  color: white;
+  font-weight: 510;
+}
+
+.total{
+  display: flex;
+  gap: 25px;
+  margin-left: 1rem;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.income
+{
+  background-color: #F0FDF4;
+  width: 33.3rem;
+  border-radius: 10px;
+}
+
+.expenses
+{
+   background-color: #FEF2F2;
+  width: 33.3rem;
+  border-radius: 10px;
+}
