@@ -128,3 +128,21 @@ input:focus{
   color: #FFF;
   margin-top: 20px;
 }
+
+.transactions-details{
+display: flex;
+  justify-content: space-between;
+  width: 33rem;
+  margin-top: -20px;
+}
+
+
+.transactions-type{
+margin-top: 0px;
+  margin-left: 15px;
+}
+
+.ntype{
+  margin-top: 1px;
+  font-size: 20px;
+}
