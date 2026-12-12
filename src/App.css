@@ -17,10 +17,6 @@ height: 50px;
   margin-bottom: -25px;
 }
 
-.heading
-{
-
-}
 
 .balance
 {
@@ -114,10 +110,6 @@ input:focus{
   background: radial-gradient(circle,white 0 3px,black 3.5px 100%);
 }
 
-.bt
-{
-
-}
 
 .btn
 {
@@ -129,20 +121,58 @@ input:focus{
   margin-top: 20px;
 }
 
-.transactions-details{
-display: flex;
-  justify-content: space-between;
-  width: 33rem;
-  margin-top: -20px;
+
+.transactions-type {
+    background-color: #FFFFFF;
+    border: 1px solid #D1D5DB;
+    border-radius: 12px;
+    padding: 15px;
+    margin: 0 15px 12px 15px;
 }
 
-
-.transactions-type{
-margin-top: 0px;
-  margin-left: 15px;
+.transactions-details {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
 }
 
-.ntype{
-  margin-top: 1px;
-  font-size: 20px;
+.transactions-details h3 {
+    margin: 0;
+}
+
+.transactions-details p {
+    margin: 0;
+    font-weight: 500;
+}
+
+.ntype {
+    margin: 5px 0 0 0;
+    font-size: 16px;
+    color: #6B7280;
+    text-transform: capitalize;
+}
+
+.btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.delete-btn {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 8px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.delete-btn:hover {
+    background-color: #FEE2E2;
+}
+
+.Footer{
+  color:#8D6767;
+  text-align: center;
 }

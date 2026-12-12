@@ -5,29 +5,29 @@ export default function Transaction({ setTransactions }) {
   const [amount, setAmount] = useState("");
   const [type, setType] = useState("");
 
-    const handleInput = (event) => {
-      if (event.target.name === "name") {
-        setName(event.target.value);
-      } else if (event.target.name === "amount") {
-        setAmount(event.target.value);
-      } else if (event.target.name === "transaction") {
-        setType(event.target.value);
-      }
-    };
+  const handleInput = (event) => {
+    if (event.target.name === "name") {
+      setName(event.target.value);
+    } else if (event.target.name === "amount") {
+      setAmount(event.target.value);
+    } else if (event.target.name === "transaction") {
+      setType(event.target.value);
+    }
+  };
 
- const handleTransaction = () => {
+  const handleTransaction = () => {
     setTransactions((prev) => [
-        ...prev,
-        {
-            name: name,
-            amount: Number(amount),
-            type: type
-        }
+      ...prev,
+      {
+        name: name,
+        amount: Number(amount),
+        type: type,
+      },
     ]);
     setName("");
     setAmount("");
     setType("");
-};
+  };
 
   return (
     <div className="tcontainer">
@@ -35,6 +35,7 @@ export default function Transaction({ setTransactions }) {
       <p style={{ color: "#5D5D5D" }}>Transaction name</p>
       <input
         type="text"
+        value={name}
         onChange={handleInput}
         className="inp"
         name="name"
@@ -45,6 +46,7 @@ export default function Transaction({ setTransactions }) {
       <input
         onChange={handleInput}
         type="text"
+        value={amount}
         className="inp"
         name="amount"
         placeholder="Enter Amount"
@@ -77,7 +79,17 @@ export default function Transaction({ setTransactions }) {
         </label>
       </div>
 
-      <button className="btn" onClick={handleTransaction}>
+      <button
+        className="btn"
+        onClick={handleTransaction}
+        disabled={
+          !name.trim() ||
+          !amount.trim() ||
+          !type ||
+          !Number.isFinite(Number(amount)) ||
+          Number(amount) <= 0
+        }
+      >
         + Add Transaction
       </button>
     </div>
